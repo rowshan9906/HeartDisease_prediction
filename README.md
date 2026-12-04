@@ -68,10 +68,15 @@ K-Means clustering is evaluated using the **Silhouette Score**.
 ```text
 Heart-Disease-Prediction/
 │
-├── Heart_Disease_Prediction.ipynb
+├── HeartDisease_prediction.ipynb
+│
+├── README.md
+│
 ├── data/
 │   └── heart_disease.csv
-└── README.md
+│
+└── images/
+    └── dataset_preview.png
 ```
 
 ## How to Run
