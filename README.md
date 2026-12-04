@@ -70,13 +70,14 @@ Heart-Disease-Prediction/
 │
 ├── HeartDisease_prediction.ipynb
 │
-├── README.md
 │
 ├── data/
 │   └── heart_disease.csv
 │
-└── images/
-    └── dataset_preview.png
+│── images/
+│    └── dataset_preview.png
+│
+└── README.md
 ```
 
 ## How to Run
